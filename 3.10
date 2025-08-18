@@ -1,0 +1,1 @@
+chore(eb): make EB deploy seamless: gunicorn port, deps slimming, /health, .ebignore, prod links, python 
