@@ -7,6 +7,8 @@ from src.pipeline.predict_pipeline import CustomData, PredictPipeline
 
 from sklearn.preprocessing import StandardScaler
 
+import utils.transport
+import utils.session
 # Create Flask application
 application = Flask(__name__)
 
